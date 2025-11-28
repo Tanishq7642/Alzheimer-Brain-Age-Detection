@@ -1,0 +1,7 @@
+# virtual environments
+alzheimer_env310/
+venv/
+.env/
+alzheimer_env/
+.vscode/
+__pycache__
